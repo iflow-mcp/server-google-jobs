@@ -1,5 +1,5 @@
 {
-  "name": "@chanmeng666/google-jobs-server",
+  "name": "@iflow-mcp/server-google-jobs",
   "version": "1.0.0",
   "description": "MCP server for Google Jobs search via Serp API",
   "type": "module",
